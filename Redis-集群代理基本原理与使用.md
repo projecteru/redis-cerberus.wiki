@@ -68,3 +68,7 @@
 * `RENAMENX` 难以保证原子性
 * `B[?]POP` 系列暂不支持, 也许以后会支持
 * 其他非数据操作
+
+# 代理信息
+
+* `proxy` 指令, 可以获取代理信息; 包括线程数 (`threads:X`), 每个线程的客户端连接数 (`clients_count:X,Y,`), 当前线程已经连接的主节点数 (`active_masters_count:X`)
