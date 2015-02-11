@@ -71,4 +71,4 @@
 
 # 代理信息
 
-* `proxy` 指令, 可以获取代理信息; 包括线程数 (`threads:X`), 每个线程的客户端连接数 (`clients_count:X,Y,`), 当前线程已经连接的主节点数 (`active_masters_count:X`)
+* `proxy` 指令, 可以获取代理信息; 包括线程数 (`threads:X`), 每个线程的客户端连接数 (`clients_count:X,Y,...`), 每个线程的缓冲区分配字节数 (`mem_buffer_alloc:X,Y,...`), 代理程序版本 (`version:X.Y.Z-yyyy-mm-dd`)
